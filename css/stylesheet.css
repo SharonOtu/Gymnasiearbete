@@ -208,3 +208,106 @@ body {
 
 }
 
+.signupForm form {
+    font-size: 0.9rem;
+    margin-bottom: 7px;
+    margin-top: 15px;
+}
+
+.signupForm input {
+    width: 100%;
+    padding: 14px 16px;
+
+    border: 1px solid #ccc;
+    border-radius: 30px;
+
+    font-size: 0.95rem;
+    outline: none;
+
+    background-color: white;
+}
+
+.signupForm button {
+    margin-top: 25px;
+    padding: 15px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #4B1268;
+    color: white;
+
+    font-size: 1rem;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.signupForm button:hover {
+    background-color: #351047;
+}
+
+.loginText {
+    margin-top: 25px;
+    text-align: center;
+    color: #777;
+}
+
+.logintext a {
+    color:#4B1268;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.errorMessage {
+    color: #b00020;
+    margin-bottom: 15px;
+}
+
+-signupVideo {
+    position: relative;
+
+    width: 100;
+    height: 650px;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    background-color: #171717;
+}
+
+.signupVideo video {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.videoOverlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 40px;
+
+    background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.75));
+
+    color: white;
+}
+
+.videoOverlay h2 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.videoOverlay p {
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 350px;
+}
+

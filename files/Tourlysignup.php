@@ -74,7 +74,7 @@ if (addUser($felt)) {
     <nav class="signupNav">
 
         <a href="index.php" class="tourlyLogo">
-            Tourly
+            <img src="../images/logo1.png">
         </a>
 
         <div class="navLinks">
@@ -108,11 +108,7 @@ if (addUser($felt)) {
                 <label for="name">First name</label>
                 <input
                     type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Enter your first name"
-                    required
-                >
+                    id="name" name="name" placeholder="Enter your first name" required>
 
                 <label for="lastname">Last name</label>
                 <input
@@ -168,7 +164,7 @@ if (addUser($felt)) {
         <section class="signupVideo">
 
             <video autoplay muted loop playsinline>
-                <source src="../images/concert.mp4" type="video/mp4">
+                <source src="../images/signupVid6.mp4" type="video/mp4">
                 Your browser does not support this video.
             </video>
 

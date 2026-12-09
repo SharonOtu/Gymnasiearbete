@@ -4,19 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheet.css">
-    <title>Already have an account? Login</title>
+    <title>Login</title>
 </head>
 <body>
-            <form method="post" action="">
-            <label for="username">Username:</label>
-            <input type="text" id="username" name="username" required>
+    <nav class="signupNav">
+
+        <a href="index.php" class="tourlyLogo">
+            <img src="../images/logo1.png">
+        </a>
+</nav>
+
+    <main class="loginContainer">
+        <section class="loginForm">
+            
+            <h1> Log in </h1>
+
+        <form method="post" action="">
+            <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username"required>
             <br>
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password" required>
+
+            <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Password" required>
             <br>
-            <input type="submit" id="submit" name="submit">
+                <button type="submit" name="submit">Login</button>
         </form>
 
-        <p><a href="signup.php">Saknar du konto?</a></p>
+        <p><a href="Tourlysignup.php">Saknar du konto?</a></p>
+      </section>
+    </main>
 </body>
 </html>

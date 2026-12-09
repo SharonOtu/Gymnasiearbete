@@ -1,4 +1,4 @@
-
+/*------------------------Index (startsida) styling ------------------------------*/
 /*Tar bort spacing*/
 *{
     margin: 0;
@@ -139,7 +139,8 @@ body {
         font-size: 0.95rem;
     }
 }
-/*------------------------Index (startsida) styling ------------------------------*/
+
+/*------------------------sign up form ------------------------------*/
 
 .signupNav {
     width: 100;
@@ -151,16 +152,19 @@ body {
 
     padding: 0 7%;
 
-    background-color: #F9EBE0;
 }
 
 .tourlyLogo {
-    font-family: Georgia, serif;
-    font-size: 2rem;
-    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
-    color: #4B1268;
-    text-decoration: none;
+.tourlyLogo img {
+    width: 140px;
+    height: auto;
+    object-fit: contain;
+    display: block;
 }
 
 .navLinks {
@@ -197,7 +201,7 @@ body {
 
 .signupForm h1 {
     font-size: 2.5rem;
-    color: #171717;
+    color: #fffbfb;
     margin-bottom: 10px;
 }
 
@@ -250,11 +254,11 @@ body {
 .loginText {
     margin-top: 25px;
     text-align: center;
-    color: #777;
+    color: #fffdfd;
 }
 
 .logintext a {
-    color:#4B1268;
+    color:#b520ff;
     text-decoration: none;
     font-weight: bold;
 }
@@ -264,7 +268,7 @@ body {
     margin-bottom: 15px;
 }
 
--signupVideo {
+.signupVideo {
     position: relative;
 
     width: 100;
@@ -284,11 +288,11 @@ body {
 
 }
 
-.videoOverlay {
+.videoOverlay { 
     position: absolute;
-    inset: 0;
+    inset: 0; /*gör att det täcker hela videon*/
 
-    display: flex;
+    display: flex; /*flexbox*/
     flex-direction: column;
     justify-content: flex-end;
 
@@ -299,15 +303,136 @@ body {
     color: white;
 }
 
-.videoOverlay h2 {
+.videoOverlay h2 {  /*Video txt*/
     font-family: Georgia, serif;
     font-size: 2.5rem;
     margin-bottom: 10px;
 }
 
-.videoOverlay p {
+.videoOverlay p { /*samma sak här*/
     font-size: 1rem;
     line-height: 1.6;
     max-width: 350px;
 }
 
+@media (max-width: 850px) { /*responsiv på mindre skärmar*/
+
+    .signupContainer {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .signupVideo {
+        height: 400px;
+    }
+}
+
+@media (max-width: 500px) { /*ännu mindre skärmar*/
+    .signupNav {
+       padding: 0.5%; 
+    }
+
+    .signupVideo {
+        height: 300px;
+    }
+
+    .signupForm h1 {
+        font-size:2rem;
+    }
+}
+
+.signupContainer {
+    position: relative;
+    z-index: 1;
+}
+
+.signupForm {
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+.signupForm form {
+    position: relative;
+    z-index: 11;
+    pointer-events: auto;
+}
+
+.signupForm input {
+    position: relative;
+    z-index: 12;
+    pointer-events: auto;
+    color: #29251f;
+    background-color: white;
+}
+
+/*----------------login form----------------*/
+/*.body {
+    background-image: url('../images/indexIMG26.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}*/
+
+.loginContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    min-height: calc(100vh - 85px);
+
+    padding: 25px 5%;
+    gap: 6%;
+    align-items: center;
+}
+
+.loginForm {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+}
+
+.loginForm h1 {
+    font-size: 2.5rem;
+    color: #fffbfb;
+    margin-bottom: 10px;
+}
+
+.loginForm form {
+    font-size: 0.9rem;
+    margin-bottom: 7px;
+    margin-top: 15px;
+}
+
+.loginForm input {
+    width: 100%;
+    padding: 14px 16px;
+
+    border: 1px solid #ccc;
+    border-radius: 30px;
+
+    font-size: 0.95rem;
+    outline: none;
+
+    background-color: white;
+}
+
+.loginForm button {
+    margin-top: 25px;
+    padding: 15px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #4B1268;
+    color: white;
+
+    font-size: 1rem;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.loginForm button:hover {
+    background-color: #351047;
+}
+
+/*h*/

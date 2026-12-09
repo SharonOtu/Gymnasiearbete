@@ -62,15 +62,13 @@ if (addUser($felt)) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <link rel="stylesheet" href="../css/stylesheet.css">
-
     <title>Join Tourly - Sign Up</title>
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
+    <!-- Nav -->
     <nav class="signupNav">
 
         <a href="index.php" class="tourlyLogo">
@@ -85,10 +83,10 @@ if (addUser($felt)) {
     </nav>
 
 
-    <!-- SIGNUP SECTION -->
+    <!-- formuläret -->
     <main class="signupContainer">
 
-        <!-- LEFT SIDE: FORM -->
+        <!-- left-->
         <section class="signupForm">
 
             <h1>Join Tourly</h1>
@@ -103,77 +101,44 @@ if (addUser($felt)) {
                 </p>
             <?php endif; ?>
 
-            <form method="POST" action="">
+        <form method="POST" action="">
+            <label for="name">First name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your first name" required>
 
-                <label for="name">First name</label>
-                <input
-                    type="text"
-                    id="name" name="name" placeholder="Enter your first name" required>
+            <label for="lastname">Last name</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" required>
 
-                <label for="lastname">Last name</label>
-                <input
-                    type="text"
-                    id="lastname"
-                    name="lastname"
-                    placeholder="Enter your last name"
-                    required
-                >
+            <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Choose a username" required>
 
-                <label for="username">Username</label>
-                <input
-                    type="text"
-                    id="username"
-                    name="username"
-                    placeholder="Choose a username"
-                    required
-                >
+            <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-                <label for="email">Email</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                >
+            <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
 
-                <label for="password">Password</label>
-                <input
-                    type="password"
-                    id="password"
-                    name="password"
-                    placeholder="Create a password"
-                    required
-                >
-
-                <button type="submit" name="submit">
-                    Create account
-                </button>
+                <button type="submit" name="submit">Create account</button>
 
             </form>
 
-            <p class="loginText">
-                Already have an account?
+            <p class="loginText"> Already have an account?
                 <a href="Tourlylogin.php">Log in</a>
             </p>
 
         </section>
 
 
-        <!-- RIGHT SIDE: VIDEO -->
+        <!-- Video signup, right -->
         <section class="signupVideo">
 
             <video autoplay muted loop playsinline>
-                <source src="../images/signupVid6.mp4" type="video/mp4">
+                <source src="../images/signupVid9.mp4" type="video/mp4">
                 Your browser does not support this video.
             </video>
 
             <div class="videoOverlay">
                 <h2>Feel the music.</h2>
-                <p>
-                    Discover artists, explore concerts
-                    and create your musical memories.
-                </p>
+                <p> Discover artists, explore concerts and create your musical memories.</p>
             </div>
 
         </section>
